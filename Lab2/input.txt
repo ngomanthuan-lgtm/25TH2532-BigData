@@ -1,0 +1,3 @@
+hello big data
+hello hadoop mapreduce
+big data is fun
