@@ -7,3 +7,4 @@
 | 3 | Lab 3: Dữ liệu thời tiết | [`Lab3/`](./Lab3) | Phân tích NCDC (`Max`, `Min`, `Avg`) và vẽ biểu đồ |
 | 4 | Lab 4: Apache Spark | [`Lab4/`](./Lab4) | Đếm từ trên Apache Spark / PySpark |
 | 5 | Lab 5: Machine Learning | [`Lab5/`](./Lab5) | Phân cụm K-Means Iris bằng Spark MLlib & Scikit-learn |
+
