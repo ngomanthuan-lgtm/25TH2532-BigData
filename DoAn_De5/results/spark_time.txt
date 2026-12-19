@@ -1,0 +1,2 @@
+Cau a: 17.30s (nodes=739454)
+Cau b: 3.73s (nodes=714545)
